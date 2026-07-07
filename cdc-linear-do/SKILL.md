@@ -41,6 +41,7 @@ git worktree add -b eng-22195 ../<repo>-eng-22195 origin/main
 
 - Build enough context from the issue, code, tests, logs, and local docs to define the expected outcome.
 - Keep the task scoped to the Linear issue. If unrelated defects, missing cleanup, or follow-on work appears, file separate Linear issues with reproduction steps, impact, and links back to the active issue.
+- Label every issue you file with exactly one `tier:1`…`tier:5` and exactly one `repo:exact|ibex|snapback` label (LLP 0319 §1; tier definitions in `.claude/skills/backlog-sweep/rubric.json`). Tier = blast radius/stakes, not effort; when in doubt, round toward the more serious tier. If you are running as a Tier 3–4 sweep group agent, still label honestly — your follow-ups get re-classified by the next sweep regardless.
 - Update Linear when meaningful progress occurs: after context is understood, when implementation starts, when blocked, when verification begins, and before final merge.
 - Make intermediate commits in the worktree when they help preserve clean checkpoints.
 
